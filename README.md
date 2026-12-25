@@ -1,48 +1,28 @@
-<<<<<<< HEAD
-# Astro Starter Kit: Minimal
+# sggi-systems-website
 
-```sh
-npm create astro@latest -- --template minimal
-```
+The SGGI Systems company website: one page built with [Astro](https://docs.astro.build).
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
+## Structure
 
 ```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+public/                 served as is: favicon, og-image.png (link previews), robots.txt
+src/pages/index.astro   the page: content at the top, styles at the bottom
+src/pages/sitemap.xml.ts  /sitemap.xml, built from `site` in astro.config.mjs
+astro.config.mjs        `site`: the public address (canonical URL, link previews, sitemap)
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Commands
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Run from the project root (Node 22 or later):
 
-Any static assets, like images, can be placed in the `public/` directory.
+| Command           | Action                                        |
+| :---------------- | :-------------------------------------------- |
+| `npm install`     | Install dependencies                          |
+| `npm run dev`     | Local dev server at `http://localhost:4321`   |
+| `npm run build`   | Build the site to `./dist/`                   |
+| `npm run preview` | Serve the built site locally before deploying |
 
-## 🧞 Commands
+## Before launch
 
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-=======
-# sggi-systems-website
-sggi-systems-website
->>>>>>> 247bbce6808cbb50d3820a21e57425b761ae13c9
+- `site` in `astro.config.mjs` and the sitemap line in `public/robots.txt` must name the real address.
+- `public/og-image.png` (1200×630) is the picture LinkedIn, WhatsApp and others show for a shared link.
