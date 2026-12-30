@@ -205,10 +205,19 @@ const packages = [
         <span class="eyebrow">LET'S START A CONVERSATION</span>
         <h2>Let's connect your business operations.</h2>
         <p>Tell us about your business and the challenges you want to solve.</p>
-        <a class="button primary" href="mailto:info@sggisystems.com">
-          Contact SGGI Systems
+        <a
+          class="button primary"
+          href="mailto:info@sggisystems.com?subject=Enquiry%20for%20SGGI%20Systems"
+        >
+          Email SGGI Systems
         </a>
-        <small>Professional business email will be configured before launch.</small>
+        <p class="contact-email">
+          Write to us at <a href="mailto:info@sggisystems.com">info@sggisystems.com</a>
+        </p>
+        <small>
+          The button opens your email app with a new message to this address.
+          If nothing opens, copy the address into your email.
+        </small>
       </section>
     </main>
 
@@ -415,6 +424,8 @@ const packages = [
   .contact { text-align: center; background: #eaf3f6; }
   .contact > p { margin: 0 auto 28px; }
   .contact small { display: block; margin-top: 16px; color: #607187; }
+  .contact .contact-email { margin: 20px auto 0; font-size: 17px; color: #142c4e; }
+  .contact .contact-email a { color: #176b87; font-weight: 700; user-select: all; }
   .footer {
     background: #142c4e; color: white; padding: 40px 8%;
     display: flex; justify-content: space-between; align-items: center;
